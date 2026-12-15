@@ -14,8 +14,8 @@ The site is in Romanian at the root and in English under `/en/`.
 | `/`          | Landing page with screenshots, download links and a contact form |
 | `/faq/`      | Frequently asked questions |
 | `/waitlist/` | Request access to the pilot |
-| `/privacy/`  | Privacy policy (draft) |
-| `/terms/`    | Terms of service (draft) |
+| `/privacy/`  | Sends visitors to the privacy policy at app.stayora.ro/legal |
+| `/terms/`    | Sends visitors to the terms at app.stayora.ro/legal |
 
 ## How it's built
 
