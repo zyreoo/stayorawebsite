@@ -2341,9 +2341,16 @@ img {
     font-size: 0.95rem;
 }
 
-.pilot-card {
-    max-width: 560px;
-    margin: 2.5rem auto 0;
+.pricing-section .early-access-grid {
+    align-items: stretch;
+}
+
+.early-access-card .pricing-amount {
+    gap: 0.4rem;
+}
+
+.pricing-note {
+    margin: 2rem auto 0;
 }
 
 .footer-legal {

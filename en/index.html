@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stayora – Hotel management software for small hotels and guesthouses</title>
-    <meta name="description" content="Booking calendar, front desk, rooms and cleaning, rates and reports in one simple app for small hotels and guesthouses. Free during the pilot.">
+    <meta name="description" content="Booking calendar, front desk, rooms and cleaning, rates and reports in one simple app for small hotels and guesthouses. 30 days free, no card.">
     <meta name="author" content="Stayora">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="theme-color" content="#0147FF">
@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://www.stayora.ro/en/">
     <meta property="og:site_name" content="Stayora">
     <meta property="og:title" content="Stayora – Hotel management software for small hotels and guesthouses">
-    <meta property="og:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. Free during the pilot.">
+    <meta property="og:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. 30 days free, no card.">
     <meta property="og:image" content="https://www.stayora.ro/public/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -28,7 +28,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Stayora – Hotel management software for small hotels and guesthouses">
-    <meta name="twitter:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. Free during the pilot.">
+    <meta name="twitter:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. 30 days free, no card.">
     <meta name="twitter:image" content="https://www.stayora.ro/public/og-image.png">
 
     <script type="application/ld+json">
@@ -63,7 +63,10 @@
         "description": "Hotel property management system (PMS) for small hotels and guesthouses: calendar, front desk, rooms and cleaning, rates, reports.",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "description": "Free during the pilot" },
+        "offers": [
+          { "@type": "Offer", "name": "Start", "price": "9", "priceCurrency": "EUR", "description": "a month; 30 days free, no card" },
+          { "@type": "Offer", "name": "Standard", "price": "29", "priceCurrency": "EUR", "description": "a month; 30 days free, no card" }
+        ],
         "featureList": [
           "Booking calendar with rooms across the top and dates down the side",
           "Group and multi-room bookings",
@@ -103,7 +106,7 @@
                 <a href="#contact" class="nav-link" data-inquiry="Contact">Contact</a>
             </div>
             <a href="/" class="lang-switch" hreflang="ro" lang="ro" aria-label="Versiunea în română">RO</a>
-            <a href="/en/waitlist/" class="btn-primary btn-header">Request access</a>
+            <a href="https://app.stayora.ro" class="btn-primary btn-header">Start free</a>
         </nav>
     </header>
     </div>
@@ -118,7 +121,7 @@
             </p>
 
             <div class="hero-ctas">
-                <a href="/en/waitlist/" class="btn-primary">Request access – free during the pilot</a>
+                <a href="https://app.stayora.ro" class="btn-primary">Start free for 30 days</a>
                 <a href="https://app.stayora.ro" class="btn-secondary">Open the web app</a>
             </div>
         </div>
@@ -292,20 +295,20 @@
             <div class="how-steps">
                 <article class="how-step">
                     <span class="how-step-number">01</span>
-                    <h3>Request access</h3>
-                    <p>Fill in a short form. It takes a minute.</p>
+                    <h3>Create your account</h3>
+                    <p>Directly in the web app, with your email address. No card.</p>
                 </article>
 
                 <article class="how-step">
                     <span class="how-step-number">02</span>
-                    <h3>We approve your hotel</h3>
-                    <p>During the pilot we approve each hotel personally and email you.</p>
+                    <h3>Add your rooms</h3>
+                    <p>The setup guide creates your hotel, step by step.</p>
                 </article>
 
                 <article class="how-step">
                     <span class="how-step-number">03</span>
-                    <h3>Add your rooms and start</h3>
-                    <p>Sign up in the web app and the setup guide creates your hotel.</p>
+                    <h3>Work free for 30 days</h3>
+                    <p>You get everything in Standard. At the end, choose the package that suits you.</p>
                 </article>
             </div>
         </div>
@@ -340,28 +343,68 @@
     <section class="pricing-section reveal" id="pricing" aria-labelledby="pricing-heading">
         <div class="pricing-inner">
             <h2 id="pricing-heading">Pricing</h2>
-            <p class="how-sub">Simple, while we are in the pilot.</p>
+            <p class="how-sub">Try everything in Standard free for 30 days, no card. Then choose your package.</p>
 
-            <div class="early-access-card early-access-card--featured pilot-card">
-                <span class="pricing-badge">Pilot</span>
-                <span class="pricing-tier">Small hotels and guesthouses</span>
-                <h3>Free during the pilot</h3>
-                <p>No card. No contract. We’ll tell you well in advance before anything costs money.</p>
-                <ul class="pricing-features">
-                    <li>Every feature in the app</li>
-                    <li>Accounts for all your staff</li>
-                    <li>Personal help from us to get started</li>
-                </ul>
-                <a href="/en/waitlist/" class="btn-primary pricing-btn">Request access – free during the pilot</a>
+            <div class="early-access-grid">
+                <div class="early-access-card">
+                    <span class="pricing-tier">Start</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">9 EUR</span>
+                        <span class="pricing-period">a month</span>
+                    </div>
+                    <p>For everyday work at the front desk.</p>
+                    <ul class="pricing-features">
+                        <li>Calendar and bookings</li>
+                        <li>Rooms and cleaning</li>
+                        <li>Guests</li>
+                        <li>Reports</li>
+                        <li>Accounts for all your staff</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn-primary pricing-btn">Start free for 30 days</a>
+                </div>
+                <div class="early-access-card early-access-card--featured">
+                    <span class="pricing-badge">30 days free</span>
+                    <span class="pricing-tier">Standard</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">29 EUR</span>
+                        <span class="pricing-period">a month</span>
+                    </div>
+                    <p>If you also sell on Booking.com, Airbnb or directly.</p>
+                    <ul class="pricing-features">
+                        <li>Everything in Start</li>
+                        <li>Booking.com and Airbnb calendars</li>
+                        <li>Your own booking page</li>
+                        <li>A link for the guest</li>
+                        <li>Invoices with e-Factura</li>
+                        <li>Promotions</li>
+                        <li>Night audit</li>
+                        <li>Waiting list</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn-primary pricing-btn">Start free for 30 days</a>
+                </div>
+                <div class="early-access-card">
+                    <span class="pricing-tier">AI assistant</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">+9 EUR</span>
+                        <span class="pricing-period">a month</span>
+                    </div>
+                    <p>Added to Start or Standard.</p>
+                    <ul class="pricing-features">
+                        <li>Answers questions about your hotel on Telegram</li>
+                        <li>Sends a summary every morning</li>
+                    </ul>
+                    <span class="download-btn-disabled" aria-disabled="true">Coming soon</span>
+                </div>
             </div>
+            <p class="how-sub pricing-note">The price is for one property, however many rooms it has. We email you at least 30 days before the first payment.</p>
         </div>
     </section>
 
     <section class="cta-final reveal" id="cta">
         <h2>Ready to try Stayora?</h2>
-        <p>Request access, or open the web app if you already have an account.</p>
+        <p>Try it free for 30 days, no card. Already have an account? Open the web app.</p>
         <div class="cta-buttons">
-            <a href="/en/waitlist/" class="btn-primary btn-large">Request access</a>
+            <a href="https://app.stayora.ro" class="btn-primary btn-large">Start free</a>
             <a href="https://app.stayora.ro" class="btn-outline btn-large">Open the web app</a>
         </div>
     </section>
@@ -412,7 +455,7 @@
                 <span class="footer-col-title">Help</span>
                 <a href="/en/faq/">FAQ</a>
                 <a href="#contact" data-inquiry="Contact">Contact</a>
-                <a href="/en/waitlist/">Request access</a>
+                <a href="https://app.stayora.ro">Start free</a>
             </div>
             <div class="footer-col">
                 <span class="footer-col-title">Legal</span>
