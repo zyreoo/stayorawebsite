@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stayora – Hotel management software for small hotels and guesthouses</title>
-    <meta name="description" content="Booking calendar, front desk, rooms and cleaning, rates and reports in one simple app for small hotels and guesthouses. Free during the pilot.">
-    <meta name="author" content="Stayora">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>Stayora – Management software for guesthouses and small hotels</title>
+    <meta name="description" content="Bookings, rooms, cleaning, guests and reports in one place. For guesthouses and small hotels. Free trial, no card needed.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0147FF">
     <meta name="format-detection" content="telephone=no">
     <link rel="canonical" href="https://www.stayora.ro/en/">
@@ -17,423 +16,365 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.stayora.ro/en/">
     <meta property="og:site_name" content="Stayora">
-    <meta property="og:title" content="Stayora – Hotel management software for small hotels and guesthouses">
-    <meta property="og:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. Free during the pilot.">
-    <meta property="og:image" content="https://www.stayora.ro/public/og-image.png">
+    <meta property="og:title" content="Stayora – Management software for guesthouses and small hotels">
+    <meta property="og:description" content="Bookings, rooms, cleaning, guests and reports in one place. For guesthouses and small hotels. Free trial, no card needed.">
+    <meta property="og:image" content="https://www.stayora.ro/public/og-en.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Stayora calendar with rooms across the top and dates down the side">
+    <meta property="og:image:alt" content="Stayora, simple software for guesthouses and small hotels, with the app calendar">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ro_RO">
-
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Stayora – Hotel management software for small hotels and guesthouses">
-    <meta name="twitter:description" content="Calendar, front desk, rooms, cleaning and reports in one simple app. Free during the pilot.">
-    <meta name="twitter:image" content="https://www.stayora.ro/public/og-image.png">
 
-    <script type="application/ld+json">
-    [
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://www.stayora.ro/#website",
-        "url": "https://www.stayora.ro/",
-        "name": "Stayora",
-        "inLanguage": ["ro", "en"],
-        "publisher": { "@id": "https://www.stayora.ro/#organization" }
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://www.stayora.ro/#organization",
-        "name": "Stayora",
-        "url": "https://www.stayora.ro",
-        "logo": "https://www.stayora.ro/public/logo.svg",
-        "sameAs": [
-          "https://www.instagram.com/stayora.ro/",
-          "https://www.linkedin.com/company/stayora"
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "@id": "https://www.stayora.ro/#software",
-        "name": "Stayora",
-        "url": "https://app.stayora.ro",
-        "description": "Hotel property management system (PMS) for small hotels and guesthouses: calendar, front desk, rooms and cleaning, rates, reports.",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "description": "Free during the pilot" },
-        "featureList": [
-          "Booking calendar with rooms across the top and dates down the side",
-          "Group and multi-room bookings",
-          "Check-in and check-out",
-          "Rooms, cleaning and maintenance",
-          "Rates and promotions",
-          "Reports and night audit",
-          "Staff roles and permissions",
-          "Booking.com and Airbnb calendar import (iCal)"
-        ],
-        "inLanguage": "en",
-        "publisher": { "@id": "https://www.stayora.ro/#organization" }
-      }
-    ]
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preload" href="/public/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+    <link rel="preload" href="/public/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <script src="/prices.js"></script>
     <link rel="icon" href="/public/iconWebPhoto.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/public/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.stayora.ro/#website",
+      "url": "https://www.stayora.ro/",
+      "name": "Stayora",
+      "inLanguage": [
+        "ro",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.stayora.ro/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.stayora.ro/#organization",
+      "name": "Stayora",
+      "url": "https://www.stayora.ro",
+      "logo": "https://www.stayora.ro/public/logo.svg",
+      "sameAs": [
+        "https://www.instagram.com/stayora.ro/",
+        "https://www.linkedin.com/company/stayora"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.stayora.ro/#software",
+      "name": "Stayora",
+      "url": "https://app.stayora.ro",
+      "description": "Bookings, rooms, cleaning, guests and reports in one place. For guesthouses and small hotels. Free trial, no card needed.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "publisher": {
+        "@id": "https://www.stayora.ro/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
-<body class="load-wrap">
-    <span id="top" class="page-top-anchor" aria-hidden="true"></span>
-    <div class="header-sticky">
-    <header class="header load-reveal">
-        <a href="#top" class="logo logo-home" aria-label="Stayora – back to top">
-            <img src="/public/logo.svg" alt="Stayora" width="120" height="28">
-        </a>
-        <nav class="nav" id="main-nav" aria-label="Main navigation">
-            <div class="nav-links">
-                <a href="#features" class="nav-link">Features</a>
-                <a href="#howItWorks" class="nav-link">How it works</a>
-                <a href="#download" class="nav-link">Download</a>
-                <a href="/en/faq/" class="nav-link">FAQ</a>
-                <a href="#contact" class="nav-link" data-inquiry="Contact">Contact</a>
-            </div>
-            <a href="/" class="lang-switch" hreflang="ro" lang="ro" aria-label="Versiunea în română">RO</a>
-            <a href="/en/waitlist/" class="btn-primary btn-header">Request access</a>
-        </nav>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="/en/" class="logo" aria-label="Stayora – home page"><img src="/public/logo.svg" alt="Stayora" width="104" height="28"></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#features">Features</a>
+                <a href="#pricing" class="keep">Pricing</a>
+                <a href="#assistant">Assistant</a>
+                <a href="/en/faq/">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="/" class="lang" hreflang="ro" lang="ro" aria-label="Versiunea în română">RO</a>
+            <a href="https://app.stayora.ro" class="btn btn--sm">Start free</a>
+        </div>
     </header>
-    </div>
 
-    <main id="main-content">
-    <section class="hero hero-with-demo">
-        <div class="hero-inner load-reveal">
-            <h1>Your hotel isn't the problem.<br>Your hotel management system is.</h1>
-
-            <p class="hero-sub">
-                Stayora is <strong>hotel management software for small hotels and guesthouses</strong>: calendar, check-in, rooms, cleaning and reports — in one place. Fewer fields, a faster front desk.
-            </p>
-
-            <div class="hero-ctas">
-                <a href="/en/waitlist/" class="btn-primary">Request access – free during the pilot</a>
-                <a href="https://app.stayora.ro" class="btn-secondary">Open the web app</a>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <h1>Simple software for guesthouses and small hotels</h1>
+                <p class="hero-sub">Keep your bookings, rooms, cleaning and takings in one place. It runs in the browser, on your computer and your phone.</p>
+                <a href="https://app.stayora.ro" class="btn"><span>Start free for <stayora-trial></stayora-trial></span></a>
+                <p class="hero-price">No card. Then from <stayora-price of="start"></stayora-price> a month, however many rooms you have.</p>
+                <p class="hero-note">In the app, choose “Create a Stayora account”. Already have one? <a class="text-link" href="https://app.stayora.ro">Open the app</a></p>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/en/calendar-phone.webp" width="442" height="440">
+                    <img src="/public/screens/en/calendar.webp" srcset="/public/screens/en/calendar-960.webp 960w, /public/screens/en/calendar.webp 1440w" sizes="(max-width: 1120px) 100vw, 1072px" alt="The Stayora calendar: rooms across the top, days down the side, bookings on each room" width="1440" height="900" fetchpriority="high">
+                </picture></div>
+                <p class="shot-note">Real screenshot of the app, with demo data.</p>
             </div>
-        </div>
+        </section>
 
-        <div class="hero-demo reveal">
-            <div class="calendar-demo-shell">
-                <div class="calendar-demo-topbar">
-                    <div class="calendar-demo-title">
-                        <strong>Calendar</strong>
-                        <span>Demo</span>
-                    </div>
-                </div>
-
-                <div class="calendar-board-wrap">
-                    <div class="calendar-board" id="calendarBoard">
-                        <div class="calendar-grid" id="calendarGrid"></div>
-                        <div class="calendar-bookings-layer" id="calendarBookingsLayer"></div>
-                    </div>
-                </div>
-
-                <div class="calendar-demo-legend">
-                    <span><i class="legend-dot confirmed"></i> Booked</span>
-                    <span><i class="legend-dot checkedin"></i> Checked in</span>
-                    <span><i class="legend-dot cleaning"></i> Cleaning</span>
-                </div>
+        <section class="section" id="features">
+            <div class="wrap">
+            <div class="section-head">
+                <h2>What you do with Stayora every day</h2>
+                <p>Instead of a notebook, spreadsheets and WhatsApp messages.</p>
             </div>
-        </div>
-    </section>
-
-    <section class="why-section reveal" id="why">
-        <div class="why-inner">
-            <h2 class="why-heading">Why <span class="why-brand"><img src="/public/writing.svg" alt="Stayora" width="120" height="28"></span>?</h2>
-            <p class="how-sub">Because a hotel shouldn’t run on notebooks and WhatsApp.</p>
-            <div class="why-grid">
-                <div class="why-item">
-                    <h3>A notebook isn’t a system</h3>
-                    <p>Mistakes happen when bookings live in notebooks, spreadsheets and messages.</p>
+            <div class="features">
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>See at a glance what today needs</h3>
+                    <p>The Today page shows who arrives, who leaves and what needs attention.</p>
+                    <ul class="ticks">
+                        <li>Check in and check out from the same page</li>
+                        <li>See rooms not yet cleaned before the guest arrives</li>
+                        <li>See who still has to pay</li>
+                    </ul>
                 </div>
-                <div class="why-item">
-                    <h3>Staff learn it on day one</h3>
-                    <p>Only the fields you need. No weeks of training.</p>
-                </div>
-                <div class="why-item">
-                    <h3>No more double bookings</h3>
-                    <p>One calendar for the whole team, plus your Booking.com and Airbnb bookings.</p>
-                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/en/today-phone.webp" width="440" height="308">
+                    <img src="/public/screens/en/today.webp" srcset="/public/screens/en/today-960.webp 960w, /public/screens/en/today.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="The Stayora Today page, with arrivals and things that need attention" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
             </div>
-        </div>
-    </section>
-
-    <section class="features-section reveal" id="features" aria-labelledby="features-heading">
-        <h2 id="features-heading">Everything your front desk needs.</h2>
-        <p class="how-sub">Real screenshots from the app.</p>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>The calendar: rooms across, dates down</h3>
-                <p>See the whole hotel at a glance. Each stay shows the number of nights, the booking channel, and a dot if it isn’t paid.</p>
-                <ul>
-                    <li>Free rooms for every date</li>
-                    <li>Drag to book several rooms and nights at once</li>
-                    <li>Group bookings in one step</li>
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>Always know which room is free and clean</h3>
+                    <p>Every room shows its state: occupied, free, dirty or in maintenance.</p>
+                    <ul class="ticks">
+                        <li>Give cleaning tasks to your staff</li>
+                        <li>Take a room with a problem out of sale</li>
+                        <li>Each colleague has their own account and sees only what they need</li>
+                    </ul>
+                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/en/rooms-phone.webp" width="584" height="336">
+                    <img src="/public/screens/en/rooms.webp" srcset="/public/screens/en/rooms-960.webp 960w, /public/screens/en/rooms.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="Rooms and their cleaning state in Stayora" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
+            </div>
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>Know how the month is going, without the maths</h3>
+                    <p>Reports build themselves from your bookings.</p>
+                    <ul class="ticks">
+                        <li>Takings and occupancy for any period</li>
+                        <li>Where your bookings come from</li>
+                        <li>Which rooms earn the most</li>
+                    </ul>
+                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/en/reports-phone.webp" width="580" height="218">
+                    <img src="/public/screens/en/reports.webp" srcset="/public/screens/en/reports-960.webp 960w, /public/screens/en/reports.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="Stayora reports, with revenue and occupancy by day" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
+            </div>
+            </div>
+            <div class="more">
+                <h3>The Standard package also gives you</h3>
+                <ul class="more-grid">
+                    <li><h4>A link to Booking.com and Airbnb</h4><p>Their bookings come into Stayora, and your occupied days close there too. It works through iCal calendars, automatically, with a short delay.</p></li>
+                    <li><h4>Your own booking page</h4><p>A link for Facebook, Google or your website. The guest asks for a room, you confirm.</p></li>
+                    <li><h4>A link for the guest</h4><p>Guests see their booking on a private link, sent by WhatsApp or email.</p></li>
+                    <li><h4>Advance payments by card <span class="tag">Coming soon</span></h4><p>You send a payment link and the money goes straight to your own Stripe account.</p></li>
+                    <li><h4>Invoices with e-Factura</h4><p>Send invoices to the Romanian tax authority from Stayora, through your own Oblio account.</p></li>
+                    <li><h4>Promotions</h4><p>Discounts and promo codes for your guests.</p></li>
                 </ul>
             </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/en/calendar.jpg" alt="Stayora calendar with rooms as columns and dates as rows" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
+            </div>
+        </section>
 
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>A calm front desk</h3>
-                <p>The Today page shows arrivals, departures and everything that needs attention.</p>
-                <ul>
-                    <li>Check in and check out in one click</li>
-                    <li>Alerts for rooms not cleaned or unpaid balances</li>
-                    <li>Night audit at the end of the day</li>
-                </ul>
+        <!-- Amounts and trial days come from /prices.js -->
+        <section class="section section--grey" id="pricing">
+            <div class="wrap">
+            <div class="section-head">
+                <h2>Clear monthly prices</h2>
+                <p>Try everything in Standard free for <stayora-trial></stayora-trial>. No card. Then pick the package that suits you.</p>
             </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/en/today.jpg" alt="Stayora Today page with arrivals and departures" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>A new booking in seconds</h3>
-                <p>Only what matters: name, dates and room. Everything else is optional.</p>
-                <ul>
-                    <li>See right away how many rooms are free</li>
-                    <li>Price comes from your rates</li>
-                    <li>Notes, add-ons and promo codes only when you need them</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/en/booking.jpg" alt="Stayora new booking form" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Rooms and cleaning</h3>
-                <p>See which rooms are occupied, free, need cleaning or are in maintenance.</p>
-                <ul>
-                    <li>Cleaning tasks for staff</li>
-                    <li>Maintenance: take a room out of sale</li>
-                    <li>Mark a room as inspected</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/en/rooms.jpg" alt="Stayora rooms and cleaning board" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Clear reports</h3>
-                <p>Revenue, occupancy, ADR and RevPAR for any period.</p>
-                <ul>
-                    <li>Booking sources</li>
-                    <li>Performance per room</li>
-                    <li>Revenue and occupancy trends</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/en/reports.jpg" alt="Stayora reports with revenue and occupancy" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-more">
-            <div class="feature-more-item">
-                <h4>Booking.com and Airbnb</h4>
-                <p>We import your calendars (iCal) every 15 minutes. Clashes show up in “Needs attention”.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Guests</h4>
-                <p>Every guest’s history, found fast with search.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Rates and promotions</h4>
-                <p>Prices per room type and promo codes.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Maintenance</h4>
-                <p>Log problems and block the room until it’s fixed.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Night audit</h4>
-                <p>Close the day properly, with a list of what’s left.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Staff roles</h4>
-                <p>Everyone sees only what they need: front desk, cleaning, manager.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>6 languages</h4>
-                <p>Romanian, English, German, French, Italian and Spanish.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Works in the browser</h4>
-                <p>On a computer, tablet or phone. Nothing to install.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="how-section reveal" id="howItWorks">
-        <div class="how-inner">
-            <h2>How it works.</h2>
-            <p class="how-sub">Three steps. No consultants.</p>
-
-            <div class="how-steps">
-                <article class="how-step">
-                    <span class="how-step-number">01</span>
-                    <h3>Request access</h3>
-                    <p>Fill in a short form. It takes a minute.</p>
-                </article>
-
-                <article class="how-step">
-                    <span class="how-step-number">02</span>
-                    <h3>We approve your hotel</h3>
-                    <p>During the pilot we approve each hotel personally and email you.</p>
-                </article>
-
-                <article class="how-step">
-                    <span class="how-step-number">03</span>
-                    <h3>Add your rooms and start</h3>
-                    <p>Sign up in the web app and the setup guide creates your hotel.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="download-section reveal" id="download" aria-labelledby="download-heading">
-        <h2 id="download-heading">Use Stayora anywhere.</h2>
-        <p class="how-sub">The web app works today. Phone apps are coming soon.</p>
-
-        <div class="download-grid">
-            <div class="download-card download-card--live">
-                <span class="download-status">Available now</span>
-                <h3>Web app</h3>
-                <p>In any browser, on a computer, tablet or phone.</p>
-                <a href="https://app.stayora.ro" class="btn-primary">Open the web app</a>
-            </div>
-            <div class="download-card" data-platform="ios">
-                <span class="download-status">Coming soon</span>
-                <h3>iPhone</h3>
-                <p>Testing through TestFlight first, then the App Store.</p>
-                <span class="download-btn-disabled" aria-disabled="true">iPhone – coming soon (TestFlight)</span>
-            </div>
-            <div class="download-card" data-platform="android">
-                <span class="download-status">Coming soon</span>
-                <h3>Android</h3>
-                <p>Getting ready for Google Play.</p>
-                <span class="download-btn-disabled" aria-disabled="true">Android – coming soon (Google Play)</span>
-            </div>
-        </div>
-    </section>
-
-    <section class="pricing-section reveal" id="pricing" aria-labelledby="pricing-heading">
-        <div class="pricing-inner">
-            <h2 id="pricing-heading">Pricing</h2>
-            <p class="how-sub">Simple, while we are in the pilot.</p>
-
-            <div class="early-access-card early-access-card--featured pilot-card">
-                <span class="pricing-badge">Pilot</span>
-                <span class="pricing-tier">Small hotels and guesthouses</span>
-                <h3>Free during the pilot</h3>
-                <p>No card. No contract. We’ll tell you well in advance before anything costs money.</p>
-                <ul class="pricing-features">
-                    <li>Every feature in the app</li>
-                    <li>Accounts for all your staff</li>
-                    <li>Personal help from us to get started</li>
-                </ul>
-                <a href="/en/waitlist/" class="btn-primary pricing-btn">Request access – free during the pilot</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="cta-final reveal" id="cta">
-        <h2>Ready to try Stayora?</h2>
-        <p>Request access, or open the web app if you already have an account.</p>
-        <div class="cta-buttons">
-            <a href="/en/waitlist/" class="btn-primary btn-large">Request access</a>
-            <a href="https://app.stayora.ro" class="btn-outline btn-large">Open the web app</a>
-        </div>
-    </section>
-
-    <section class="contact-section reveal" id="contact">
-        <div class="contact-inner">
-            <h2>Contact us</h2>
-            <p class="contact-sub">We reply within one business day.</p>
-
-            <form class="contact-form">
-                <input type="hidden" name="inquiryType" value="Contact">
-                <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-                <div class="form-row">
-                    <input class="contact-input" type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
+            <div class="plans">
+                <div class="plan">
+                    <h3 class="plan-name">Start</h3>
+                    <p class="plan-price"><stayora-price of="start"></stayora-price> <span>a month</span></p>
+                    <p>For everyday bookings and rooms.</p>
+                    <ul class="ticks">
+                        <li>Calendar and bookings</li>
+                        <li>Rooms and room types</li>
+                        <li>Cleaning</li>
+                        <li>Guests</li>
+                        <li>Basic reports</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn btn--quiet"><span>Start free for <stayora-trial></stayora-trial></span></a>
                 </div>
-
-                <div class="form-row">
-                    <input class="contact-input" type="email" name="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required>
+                <div class="plan plan--main">
+                    <h3 class="plan-name">Standard <span class="tag">In the free trial</span></h3>
+                    <p class="plan-price"><stayora-price of="standard"></stayora-price> <span>a month</span></p>
+                    <p>If you also sell on Booking.com or directly.</p>
+                    <ul class="ticks">
+                        <li>Everything in Start</li>
+                        <li>Sync with Booking.com, Airbnb and others</li>
+                        <li>Your own booking page</li>
+                        <li>A link for the guest</li>
+                        <li>Advance payments by card <span class="tag">Coming soon</span></li>
+                        <li>Invoices with e-Factura</li>
+                        <li>Promotions</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn"><span>Start free for <stayora-trial></stayora-trial></span></a>
                 </div>
-
-                <div class="form-row">
-                    <textarea class="contact-textarea" name="message" placeholder="Tell us about your property: how many rooms, and what you use today." aria-label="Message" rows="5" required></textarea>
+                <div class="plan">
+                    <h3 class="plan-name">AI assistant <span class="tag">Coming soon</span></h3>
+                    <p class="plan-price">+ <stayora-price of="assistant"></stayora-price> <span>a month</span></p>
+                    <p>Added to either Start or Standard.</p>
+                    <ul class="ticks">
+                        <li>Answers questions about your guesthouse on Telegram</li>
+                        <li>Sends a summary every morning</li>
+                    </ul>
+                    <p class="plan-foot">You can’t buy it yet, and it isn’t part of the free trial.</p>
                 </div>
+            </div>
+            <div class="pricing-notes"><p>The price is for one property, however many rooms it has.</p><p>Paying for packages is not switched on yet. Until then you pay nothing, and we email you at least 30 days before any first payment.</p></div>
 
-                <button type="submit" class="contact-btn">Send message</button>
-            </form>
-        </div>
-    </section>
+            <div class="compare">
+                <h3>What each package includes</h3>
+                <table>
+                    <thead>
+                        <tr><th scope="col">Feature</th><th scope="col">Start</th><th scope="col">Standard</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Price per month</th><td><stayora-price of="start"></stayora-price></td><td><stayora-price of="standard"></stayora-price></td></tr>
+                        <tr><th scope="row">Calendar and bookings</th><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Rooms and room types</th><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Cleaning</th><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Guests</th><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Basic reports</th><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Sync with Booking.com, Airbnb and others</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Your own booking page</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">A link for the guest</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Advance payments by card <span class="tag">Coming soon</span></th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Invoices with e-Factura, through Oblio</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Promotions</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">Night audit and waiting list</th><td><span class="no">No</span></td><td><span class="yes">Yes</span></td></tr>
+                        <tr><th scope="row">AI assistant on Telegram <span class="tag">Coming soon</span></th><td>+ <stayora-price of="assistant"></stayora-price></td><td>+ <stayora-price of="assistant"></stayora-price></td></tr>
+                    </tbody>
+                </table>
+            </div>
 
+            <div class="pricing-faq">
+                <h3>Questions about pricing</h3>
+                <div class="faq">
+                    <details>
+                        <summary>What happens after the free trial?</summary>
+                        <p>You choose Start or Standard. If you choose nothing, you pay nothing: you can still see your data, but you can’t add or change anything until you pick a package. An account left without a package may be closed after another 60 days, so download a copy of your data in good time.</p>
+                    </details>
+                    <details>
+                        <summary>Can I change my package?</summary>
+                        <p>Yes, in Settings, whenever you like. If you move from Standard to Start, what you already made stays visible, but the Standard features stop.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a card?</summary>
+                        <p>No. You sign up with your email address and start. You only add a card when you choose a paid package.</p>
+                    </details>
+                    <details>
+                        <summary>Is my data mine?</summary>
+                        <p>Yes. Your bookings, guests and invoices belong to you, and you can download them from Settings at any time.</p>
+                    </details>
+                    <details>
+                        <summary>How do I cancel?</summary>
+                        <p>During the free trial there is nothing to cancel, because you gave no card. You stop a paid package in Settings, under “Plan and billing”. Separately, you can delete your account in Settings. That is immediate and permanent, so download a copy of your data first.</p>
+                    </details>
+                </div>
+                <p class="faq-more"><a class="text-link" href="/en/faq/">See all questions</a></p>
+            </div>
+            </div>
+        </section>
+
+        <section class="section" id="assistant">
+            <div class="wrap assistant">
+                <div class="assistant-text">
+                    <span class="tag">Coming soon</span>
+                    <h2>Ask on Telegram, know right away</h2>
+                    <p>The AI assistant knows what is in Stayora and answers like a normal message. Handy when you are out and a guest calls.</p>
+                    <ul class="ticks">
+                        <li>Which rooms are free, today or on other days</li>
+                        <li>Who arrives, who leaves and who still has to pay</li>
+                        <li>Which rooms need cleaning and what needs fixing</li>
+                        <li>How much you took and how the month is going</li>
+                        <li>A summary of the day, every morning</li>
+                    </ul>
+                    <p class="small">The assistant only reads. It doesn’t make, move or cancel bookings: that stays with you. Questions pass through Telegram and Anthropic (Claude).</p>
+                </div>
+                <figure class="chat">
+                    <figcaption>Stayora <span class="tag">Example conversation</span></figcaption>
+                    <p class="me">Which rooms are free tomorrow?</p>
+                    <p class="bot">You have 3 free rooms tomorrow: 103, 105 and 201.</p>
+                    <p class="me">Who is arriving?</p>
+                    <p class="bot">Two arrivals: Maria Ionescu in room 102 and Andrei Pop in room 204. Room 204 has not been cleaned yet.</p>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section--grey" id="start">
+            <div class="wrap">
+                <div class="section-head"><h2>How to start</h2></div>
+                <ol class="steps">
+                    <li><h3>1. Create your account</h3><p>With your name, email address and a password. No card.</p></li>
+                    <li><h3>2. Add your rooms</h3><p>The app guides you step by step through rooms and prices.</p></li>
+                    <li><h3>3. Make your first booking</h3><p>Type the name, pick the dates and the room. The rest is optional.</p></li>
+                </ol>
+                <p class="steps-note">Stayora works in any browser, with nothing to install. iPhone and Android apps are coming soon. Need help getting started? <a class="text-link" href="#contact">Write to us</a>.</p>
+            </div>
+        </section>
+
+        <section class="closing">
+            <div class="wrap">
+                <h2>Try Stayora at your guesthouse</h2>
+                <p>No card and no contract. If it doesn’t suit you, you pay nothing.</p>
+                <a href="https://app.stayora.ro" class="btn btn--invert"><span>Start free for <stayora-trial></stayora-trial></span></a>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="wrap contact">
+                <div class="section-head">
+                    <h2>Write to us</h2>
+                    <p>Have a question, or want help getting started? We reply within one business day.</p>
+                </div>
+                <form class="contact-form">
+                    <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+                    <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+                    <label>Your message<textarea name="message" rows="5" placeholder="For example: how many rooms you have and what you use today" required></textarea></label>
+                    <button type="submit" class="btn">Send message</button>
+                    <p class="form-status" aria-live="polite"></p>
+                    <p class="muted shot-note">We only use your details to reply. See our <a class="text-link" href="https://app.stayora.ro/legal/en/privacy.html">privacy policy</a>.</p>
+                </form>
+            </div>
+        </section>
     </main>
 
-    <footer class="footer reveal" id="site-footer">
-        <div class="footer-brand">
-            <a href="#top" class="logo logo-home" aria-label="Stayora – back to top">
-                <img src="/public/logo.svg" alt="Stayora" width="120" height="28">
-            </a>
-            <p class="footer-tagline">Hotel management for small hotels and guesthouses.</p>
-        </div>
-        <div class="footer-links">
-            <div class="footer-col">
-                <span class="footer-col-title">Product</span>
-                <a href="#features">Features</a>
-                <a href="#howItWorks">How it works</a>
-                <a href="#download">Download</a>
-                <a href="https://app.stayora.ro">Web app</a>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <img src="/public/logo.svg" alt="Stayora" width="104" height="28">
+                    <p>Management software for guesthouses and small hotels.</p>
+                </div>
+                <div>
+                    <h2>Stayora</h2>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="/en/faq/">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://app.stayora.ro">Open the app</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="https://app.stayora.ro/legal/en/terms.html">Terms</a></li>
+                        <li><a href="https://app.stayora.ro/legal/en/privacy.html">Privacy policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Follow us</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/stayora.ro/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/company/stayora" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Help</span>
-                <a href="/en/faq/">FAQ</a>
-                <a href="#contact" data-inquiry="Contact">Contact</a>
-                <a href="/en/waitlist/">Request access</a>
-            </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Legal</span>
-                <a href="https://app.stayora.ro/legal/en/privacy.html">Privacy policy</a>
-                <a href="https://app.stayora.ro/legal/en/terms.html">Terms</a>
-                <a href="/" hreflang="ro" lang="ro">Română</a>
-            </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Follow</span>
-                <a href="https://www.instagram.com/stayora.ro/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Stayora on Instagram">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                    Instagram
-                </a>
-                <a href="https://www.linkedin.com/company/stayora" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Stayora on LinkedIn">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                    LinkedIn
-                </a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p class="footer-copy">© 2026 Stayora. All rights reserved.</p>
+            <p class="copyright">© 2026 Stayora. All rights reserved.</p>
         </div>
     </footer>
     <script src="/script.js"></script>

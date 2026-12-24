@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stayora – Program de gestiune pentru hoteluri mici și pensiuni</title>
-    <meta name="description" content="Calendar de rezervări, recepție, camere și curățenie, tarife și rapoarte într-o singură aplicație. Pentru hoteluri mici și pensiuni. Gratuit în perioada pilot.">
-    <meta name="author" content="Stayora">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>Stayora – Program de gestiune pentru pensiuni și hoteluri mici</title>
+    <meta name="description" content="Rezervări, camere, curățenie, oaspeți și rapoarte într-un singur loc, în română. Pentru pensiuni și hoteluri mici. Perioadă de probă gratuită, fără card.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0147FF">
     <meta name="format-detection" content="telephone=no">
     <link rel="canonical" href="https://www.stayora.ro/">
@@ -17,423 +16,365 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.stayora.ro/">
     <meta property="og:site_name" content="Stayora">
-    <meta property="og:title" content="Stayora – Program de gestiune pentru hoteluri mici și pensiuni">
-    <meta property="og:description" content="Calendar, recepție, camere, curățenie și rapoarte într-o singură aplicație. Gratuit în perioada pilot.">
-    <meta property="og:image" content="https://www.stayora.ro/public/og-image.png">
+    <meta property="og:title" content="Stayora – Program de gestiune pentru pensiuni și hoteluri mici">
+    <meta property="og:description" content="Rezervări, camere, curățenie, oaspeți și rapoarte într-un singur loc, în română. Pentru pensiuni și hoteluri mici. Perioadă de probă gratuită, fără card.">
+    <meta property="og:image" content="https://www.stayora.ro/public/og-ro.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Calendarul Stayora cu camerele sus și zilele în jos">
+    <meta property="og:image:alt" content="Stayora, programul simplu pentru pensiuni și hoteluri mici, cu calendarul aplicației">
     <meta property="og:locale" content="ro_RO">
     <meta property="og:locale:alternate" content="en_US">
-
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Stayora – Program de gestiune pentru hoteluri mici și pensiuni">
-    <meta name="twitter:description" content="Calendar, recepție, camere, curățenie și rapoarte într-o singură aplicație. Gratuit în perioada pilot.">
-    <meta name="twitter:image" content="https://www.stayora.ro/public/og-image.png">
 
-    <script type="application/ld+json">
-    [
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://www.stayora.ro/#website",
-        "url": "https://www.stayora.ro/",
-        "name": "Stayora",
-        "inLanguage": ["ro", "en"],
-        "publisher": { "@id": "https://www.stayora.ro/#organization" }
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://www.stayora.ro/#organization",
-        "name": "Stayora",
-        "url": "https://www.stayora.ro",
-        "logo": "https://www.stayora.ro/public/logo.svg",
-        "sameAs": [
-          "https://www.instagram.com/stayora.ro/",
-          "https://www.linkedin.com/company/stayora"
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "@id": "https://www.stayora.ro/#software",
-        "name": "Stayora",
-        "url": "https://app.stayora.ro",
-        "description": "Program de gestiune (PMS) pentru hoteluri mici și pensiuni: calendar, recepție, camere și curățenie, tarife, rapoarte.",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "description": "Gratuit în perioada pilot" },
-        "featureList": [
-          "Calendar de rezervări cu camerele sus și zilele în jos",
-          "Rezervări de grup și pe mai multe camere",
-          "Check-in și check-out",
-          "Camere, curățenie și mentenanță",
-          "Tarife și promoții",
-          "Rapoarte și audit de noapte",
-          "Roluri și permisiuni pentru personal",
-          "Import calendar Booking.com și Airbnb (iCal)"
-        ],
-        "inLanguage": "ro",
-        "publisher": { "@id": "https://www.stayora.ro/#organization" }
-      }
-    ]
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preload" href="/public/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+    <link rel="preload" href="/public/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <script src="/prices.js"></script>
     <link rel="icon" href="/public/iconWebPhoto.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/public/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.stayora.ro/#website",
+      "url": "https://www.stayora.ro/",
+      "name": "Stayora",
+      "inLanguage": [
+        "ro",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.stayora.ro/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.stayora.ro/#organization",
+      "name": "Stayora",
+      "url": "https://www.stayora.ro",
+      "logo": "https://www.stayora.ro/public/logo.svg",
+      "sameAs": [
+        "https://www.instagram.com/stayora.ro/",
+        "https://www.linkedin.com/company/stayora"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.stayora.ro/#software",
+      "name": "Stayora",
+      "url": "https://app.stayora.ro",
+      "description": "Rezervări, camere, curățenie, oaspeți și rapoarte într-un singur loc, în română. Pentru pensiuni și hoteluri mici. Perioadă de probă gratuită, fără card.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "publisher": {
+        "@id": "https://www.stayora.ro/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
-<body class="load-wrap">
-    <span id="top" class="page-top-anchor" aria-hidden="true"></span>
-    <div class="header-sticky">
-    <header class="header load-reveal">
-        <a href="#top" class="logo logo-home" aria-label="Stayora – sus">
-            <img src="/public/logo.svg" alt="Stayora" width="120" height="28">
-        </a>
-        <nav class="nav" id="main-nav" aria-label="Navigare principală">
-            <div class="nav-links">
-                <a href="#features" class="nav-link">Funcții</a>
-                <a href="#howItWorks" class="nav-link">Cum funcționează</a>
-                <a href="#download" class="nav-link">Descarcă</a>
-                <a href="/faq/" class="nav-link">Întrebări</a>
-                <a href="#contact" class="nav-link" data-inquiry="Contact">Contact</a>
-            </div>
-            <a href="/en/" class="lang-switch" hreflang="en" lang="en" aria-label="English version">EN</a>
-            <a href="/waitlist/" class="btn-primary btn-header">Cere acces</a>
-        </nav>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="/" class="logo" aria-label="Stayora – pagina principală"><img src="/public/logo.svg" alt="Stayora" width="104" height="28"></a>
+            <nav class="site-nav" aria-label="Navigare principală">
+                <a href="#features">Funcții</a>
+                <a href="#pricing" class="keep">Prețuri</a>
+                <a href="#assistant">Asistent</a>
+                <a href="/faq/">Întrebări</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="/en/" class="lang" hreflang="en" lang="en" aria-label="English version">EN</a>
+            <a href="https://app.stayora.ro" class="btn btn--sm">Începe gratuit</a>
+        </div>
     </header>
-    </div>
 
-    <main id="main-content">
-    <section class="hero hero-with-demo">
-        <div class="hero-inner load-reveal">
-            <h1>Hotelul tău nu e problema.<br>Sistemul tău de management este.</h1>
-
-            <p class="hero-sub">
-                Stayora este <strong>programul de gestiune pentru hoteluri mici și pensiuni</strong>: calendar, check-in, camere, curățenie și rapoarte — într-un singur loc. Mai puține câmpuri, recepție mai rapidă.
-            </p>
-
-            <div class="hero-ctas">
-                <a href="/waitlist/" class="btn-primary">Cere acces – gratuit în pilot</a>
-                <a href="https://app.stayora.ro" class="btn-secondary">Deschide aplicația web</a>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <h1>Programul simplu pentru pensiuni și hoteluri mici</h1>
+                <p class="hero-sub">Ții rezervările, camerele, curățenia și încasările într-un singur loc, în română. Merge în browser, pe calculator și pe telefon.</p>
+                <a href="https://app.stayora.ro" class="btn"><span>Începe gratuit <stayora-trial></stayora-trial></span></a>
+                <p class="hero-price">Fără card. Apoi de la <stayora-price of="start"></stayora-price> pe lună, oricâte camere ai.</p>
+                <p class="hero-note">În aplicație, apasă „Creează un cont Stayora”. Ai deja cont? <a class="text-link" href="https://app.stayora.ro">Intră în aplicație</a></p>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/ro/calendar-phone.webp" width="442" height="440">
+                    <img src="/public/screens/ro/calendar.webp" srcset="/public/screens/ro/calendar-960.webp 960w, /public/screens/ro/calendar.webp 1440w" sizes="(max-width: 1120px) 100vw, 1072px" alt="Calendarul Stayora: camerele sus, zilele în jos, rezervările pe fiecare cameră" width="1440" height="900" fetchpriority="high">
+                </picture></div>
+                <p class="shot-note">Imagine reală din aplicație, cu date de demonstrație.</p>
             </div>
-        </div>
+        </section>
 
-        <div class="hero-demo reveal">
-            <div class="calendar-demo-shell">
-                <div class="calendar-demo-topbar">
-                    <div class="calendar-demo-title">
-                        <strong>Calendar</strong>
-                        <span>Demo</span>
-                    </div>
-                </div>
-
-                <div class="calendar-board-wrap">
-                    <div class="calendar-board" id="calendarBoard">
-                        <div class="calendar-grid" id="calendarGrid"></div>
-                        <div class="calendar-bookings-layer" id="calendarBookingsLayer"></div>
-                    </div>
-                </div>
-
-                <div class="calendar-demo-legend">
-                    <span><i class="legend-dot confirmed"></i> Rezervat</span>
-                    <span><i class="legend-dot checkedin"></i> Cazat</span>
-                    <span><i class="legend-dot cleaning"></i> Curățenie</span>
-                </div>
+        <section class="section" id="features">
+            <div class="wrap">
+            <div class="section-head">
+                <h2>Ce faci cu Stayora în fiecare zi</h2>
+                <p>În loc de caiet, tabele și mesaje pe WhatsApp.</p>
             </div>
-        </div>
-    </section>
-
-    <section class="why-section reveal" id="why">
-        <div class="why-inner">
-            <h2 class="why-heading">De ce <span class="why-brand"><img src="/public/writing.svg" alt="Stayora" width="120" height="28"></span>?</h2>
-            <p class="how-sub">Pentru că un hotel nu trebuie condus din caiet și WhatsApp.</p>
-            <div class="why-grid">
-                <div class="why-item">
-                    <h3>Caietul nu e un sistem</h3>
-                    <p>Greșelile apar când rezervările stau în caiete, tabele și mesaje.</p>
+            <div class="features">
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>Vezi dintr-o privire ce ai de făcut azi</h3>
+                    <p>Pagina „Azi” îți arată cine sosește, cine pleacă și ce cere atenție.</p>
+                    <ul class="ticks">
+                        <li>Check-in și check-out din aceeași pagină</li>
+                        <li>Vezi camerele necurățate înainte să sosească oaspetele</li>
+                        <li>Vezi cine mai are de plătit</li>
+                    </ul>
                 </div>
-                <div class="why-item">
-                    <h3>Personalul învață în prima zi</h3>
-                    <p>Doar câmpurile de care ai nevoie. Fără săptămâni de training.</p>
-                </div>
-                <div class="why-item">
-                    <h3>Fără suprarezervări</h3>
-                    <p>Un singur calendar pentru toată echipa, plus rezervările din Booking.com și Airbnb.</p>
-                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/ro/today-phone.webp" width="440" height="308">
+                    <img src="/public/screens/ro/today.webp" srcset="/public/screens/ro/today-960.webp 960w, /public/screens/ro/today.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="Pagina Azi din Stayora, cu sosirile și lucrurile care cer atenție" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
             </div>
-        </div>
-    </section>
-
-    <section class="features-section reveal" id="features" aria-labelledby="features-heading">
-        <h2 id="features-heading">Tot ce îți trebuie la recepție.</h2>
-        <p class="how-sub">Imagini reale din aplicație.</p>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Calendarul: camerele sus, zilele în jos</h3>
-                <p>Vezi tot hotelul dintr-o privire. Fiecare sejur arată numărul de nopți, canalul de rezervare și un punct dacă nu e plătit.</p>
-                <ul>
-                    <li>Câte camere libere ai în fiecare zi</li>
-                    <li>Tragi cu mouse-ul ca să rezervi mai multe camere și nopți</li>
-                    <li>Rezervări de grup într-un singur pas</li>
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>Știi mereu ce cameră e liberă și curată</h3>
+                    <p>Fiecare cameră își arată starea: ocupată, liberă, murdară sau în mentenanță.</p>
+                    <ul class="ticks">
+                        <li>Dai sarcini de curățenie personalului</li>
+                        <li>Scoți din vânzare o cameră cu probleme</li>
+                        <li>Fiecare coleg are contul lui și vede doar ce îi trebuie</li>
+                    </ul>
+                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/ro/rooms-phone.webp" width="584" height="336">
+                    <img src="/public/screens/ro/rooms.webp" srcset="/public/screens/ro/rooms-960.webp 960w, /public/screens/ro/rooms.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="Camerele și starea curățeniei în Stayora" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
+            </div>
+            <div class="feature">
+                <div class="feature-text">
+                    <h3>Afli cum merge luna, fără calcule</h3>
+                    <p>Rapoartele se fac singure din rezervările tale.</p>
+                    <ul class="ticks">
+                        <li>Încasări și grad de ocupare pe orice perioadă</li>
+                        <li>De unde vin rezervările</li>
+                        <li>Ce camere aduc cel mai mult</li>
+                    </ul>
+                </div>
+                <div class="shot"><picture>
+                    <source media="(max-width: 640px)" srcset="/public/screens/ro/reports-phone.webp" width="580" height="218">
+                    <img src="/public/screens/ro/reports.webp" srcset="/public/screens/ro/reports-960.webp 960w, /public/screens/ro/reports.webp 1440w" sizes="(max-width: 960px) 100vw, 620px" alt="Rapoartele Stayora, cu veniturile și ocuparea pe zile" width="1440" height="900" loading="lazy" decoding="async">
+                </picture></div>
+            </div>
+            </div>
+            <div class="more">
+                <h3>În pachetul Standard ai și</h3>
+                <ul class="more-grid">
+                    <li><h4>Legătura cu Booking.com și Airbnb</h4><p>Rezervările de acolo intră în Stayora, iar zilele ocupate la tine se închid și acolo. Legătura se face prin calendare iCal, automat, cu o mică întârziere.</p></li>
+                    <li><h4>Pagina ta de rezervări</h4><p>Un link pentru Facebook, Google sau site-ul tău. Oaspetele cere o cameră, tu confirmi.</p></li>
+                    <li><h4>Link pentru oaspete</h4><p>Oaspetele își vede rezervarea pe un link privat, trimis pe WhatsApp sau pe email.</p></li>
+                    <li><h4>Avans online cu cardul <span class="tag">În curând</span></h4><p>Trimiți un link de plată, iar banii intră direct în contul tău Stripe.</p></li>
+                    <li><h4>Facturi cu e-Factura</h4><p>Trimiți factura la ANAF din Stayora, prin contul tău Oblio.</p></li>
+                    <li><h4>Promoții</h4><p>Reduceri și coduri promoționale pentru oaspeții tăi.</p></li>
                 </ul>
             </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/ro/calendar.jpg" alt="Calendarul Stayora cu camerele pe coloane și zilele pe rânduri" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
+            </div>
+        </section>
 
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Recepția, fără stres</h3>
-                <p>Pagina „Azi” îți arată sosirile, plecările și tot ce cere atenție.</p>
-                <ul>
-                    <li>Check-in și check-out dintr-un clic</li>
-                    <li>Avertizări pentru camere necurățate sau plăți restante</li>
-                    <li>Audit de noapte la final de zi</li>
-                </ul>
+        <!-- Amounts and trial days come from /prices.js -->
+        <section class="section section--grey" id="pricing">
+            <div class="wrap">
+            <div class="section-head">
+                <h2>Prețuri clare, pe lună</h2>
+                <p>Încerci gratuit <stayora-trial></stayora-trial> tot ce e în Standard. Fără card. Apoi alegi pachetul care ți se potrivește.</p>
             </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/ro/today.jpg" alt="Pagina Azi din Stayora cu sosiri și plecări" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Rezervare nouă în câteva secunde</h3>
-                <p>Doar ce contează: numele, datele și camera. Restul e opțional.</p>
-                <ul>
-                    <li>Vezi imediat câte camere sunt libere</li>
-                    <li>Prețul se calculează după tarif</li>
-                    <li>Note, servicii extra și coduri promoționale, doar când ai nevoie</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/ro/booking.jpg" alt="Formularul de rezervare nouă din Stayora" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Camere și curățenie</h3>
-                <p>Vezi ce cameră e ocupată, liberă, de curățat sau în mentenanță.</p>
-                <ul>
-                    <li>Sarcini de curățenie pentru personal</li>
-                    <li>Mentenanță: scoți o cameră din vânzare</li>
-                    <li>Marchezi camera ca verificată</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/ro/rooms.jpg" alt="Panoul de camere și curățenie din Stayora" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-row">
-            <div class="feature-text">
-                <h3>Rapoarte clare</h3>
-                <p>Încasări, grad de ocupare, ADR și RevPAR pentru orice perioadă.</p>
-                <ul>
-                    <li>Surse de rezervare</li>
-                    <li>Performanța fiecărei camere</li>
-                    <li>Tendințe de încasări și ocupare</li>
-                </ul>
-            </div>
-            <figure class="feature-shot">
-                <img src="/public/screens/ro/reports.jpg" alt="Rapoartele Stayora cu încasări și ocupare" width="1440" height="900" loading="lazy" decoding="async">
-            </figure>
-        </div>
-
-        <div class="feature-more">
-            <div class="feature-more-item">
-                <h4>Booking.com și Airbnb</h4>
-                <p>Importăm calendarele tale (iCal) la fiecare 15 minute. Suprapunerile apar la „Necesită atenție”.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Oaspeți</h4>
-                <p>Istoricul fiecărui oaspete, găsit rapid cu căutarea.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Tarife și promoții</h4>
-                <p>Prețuri pe tip de cameră și coduri promoționale.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Mentenanță</h4>
-                <p>Notezi problemele și blochezi camera până e reparată.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Audit de noapte</h4>
-                <p>Închizi ziua corect, cu tot ce a rămas de făcut.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Personal și permisiuni</h4>
-                <p>Fiecare om vede doar ce are nevoie: recepție, curățenie, manager.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>6 limbi</h4>
-                <p>Română, engleză, germană, franceză, italiană și spaniolă.</p>
-            </div>
-            <div class="feature-more-item">
-                <h4>Merge în browser</h4>
-                <p>Pe calculator, tabletă sau telefon. Fără instalare.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="how-section reveal" id="howItWorks">
-        <div class="how-inner">
-            <h2>Cum funcționează.</h2>
-            <p class="how-sub">Trei pași. Fără consultanți.</p>
-
-            <div class="how-steps">
-                <article class="how-step">
-                    <span class="how-step-number">01</span>
-                    <h3>Ceri acces</h3>
-                    <p>Completezi formularul scurt. Durează un minut.</p>
-                </article>
-
-                <article class="how-step">
-                    <span class="how-step-number">02</span>
-                    <h3>Aprobăm hotelul tău</h3>
-                    <p>În perioada pilot aprobăm fiecare hotel personal și îți scriem pe email.</p>
-                </article>
-
-                <article class="how-step">
-                    <span class="how-step-number">03</span>
-                    <h3>Adaugi camerele și începi</h3>
-                    <p>Îți faci cont în aplicația web, iar asistentul de pornire creează hotelul tău.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="download-section reveal" id="download" aria-labelledby="download-heading">
-        <h2 id="download-heading">Folosește Stayora oriunde.</h2>
-        <p class="how-sub">Aplicația web merge acum. Aplicațiile de telefon vin în curând.</p>
-
-        <div class="download-grid">
-            <div class="download-card download-card--live">
-                <span class="download-status">Disponibil acum</span>
-                <h3>Aplicația web</h3>
-                <p>În orice browser, pe calculator, tabletă sau telefon.</p>
-                <a href="https://app.stayora.ro" class="btn-primary">Deschide aplicația web</a>
-            </div>
-            <div class="download-card" data-platform="ios">
-                <span class="download-status">În curând</span>
-                <h3>iPhone</h3>
-                <p>Testare prin TestFlight, apoi App Store.</p>
-                <span class="download-btn-disabled" aria-disabled="true">În curând pe TestFlight</span>
-            </div>
-            <div class="download-card" data-platform="android">
-                <span class="download-status">În curând</span>
-                <h3>Android</h3>
-                <p>În pregătire pentru Google Play.</p>
-                <span class="download-btn-disabled" aria-disabled="true">În curând pe Google Play</span>
-            </div>
-        </div>
-    </section>
-
-    <section class="pricing-section reveal" id="pricing" aria-labelledby="pricing-heading">
-        <div class="pricing-inner">
-            <h2 id="pricing-heading">Preț</h2>
-            <p class="how-sub">Simplu, cât timp suntem în pilot.</p>
-
-            <div class="early-access-card early-access-card--featured pilot-card">
-                <span class="pricing-badge">Pilot</span>
-                <span class="pricing-tier">Hoteluri mici și pensiuni</span>
-                <h3>Gratuit în perioada pilot</h3>
-                <p>Fără card. Fără contract. Te anunțăm din timp înainte de orice cost.</p>
-                <ul class="pricing-features">
-                    <li>Toate funcțiile din aplicație</li>
-                    <li>Utilizatori pentru tot personalul</li>
-                    <li>Ajutor direct de la noi la pornire</li>
-                </ul>
-                <a href="/waitlist/" class="btn-primary pricing-btn">Cere acces – gratuit în pilot</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="cta-final reveal" id="cta">
-        <h2>Gata să încerci Stayora?</h2>
-        <p>Cere acces sau deschide aplicația web dacă ai deja cont.</p>
-        <div class="cta-buttons">
-            <a href="/waitlist/" class="btn-primary btn-large">Cere acces</a>
-            <a href="https://app.stayora.ro" class="btn-outline btn-large">Deschide aplicația web</a>
-        </div>
-    </section>
-
-    <section class="contact-section reveal" id="contact">
-        <div class="contact-inner">
-            <h2>Scrie-ne</h2>
-            <p class="contact-sub">Îți răspundem în cel mult o zi lucrătoare.</p>
-
-            <form class="contact-form">
-                <input type="hidden" name="inquiryType" value="Contact">
-                <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-                <div class="form-row">
-                    <input class="contact-input" type="text" name="name" placeholder="Numele tău" aria-label="Numele tău" autocomplete="name" required>
+            <div class="plans">
+                <div class="plan">
+                    <h3 class="plan-name">Start</h3>
+                    <p class="plan-price"><stayora-price of="start"></stayora-price> <span>pe lună</span></p>
+                    <p>Pentru rezervările și camerele de zi cu zi.</p>
+                    <ul class="ticks">
+                        <li>Calendar și rezervări</li>
+                        <li>Camere și tipuri de camere</li>
+                        <li>Curățenie</li>
+                        <li>Oaspeți</li>
+                        <li>Rapoarte de bază</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn btn--quiet"><span>Începe gratuit <stayora-trial></stayora-trial></span></a>
                 </div>
-
-                <div class="form-row">
-                    <input class="contact-input" type="email" name="email" placeholder="Emailul tău" aria-label="Emailul tău" autocomplete="email" required>
+                <div class="plan plan--main">
+                    <h3 class="plan-name">Standard <span class="tag">Inclus în probă</span></h3>
+                    <p class="plan-price"><stayora-price of="standard"></stayora-price> <span>pe lună</span></p>
+                    <p>Pentru cine vinde și pe Booking.com sau direct.</p>
+                    <ul class="ticks">
+                        <li>Tot ce e în Start</li>
+                        <li>Sincronizare cu Booking.com, Airbnb și altele</li>
+                        <li>Pagină proprie de rezervări</li>
+                        <li>Link pentru oaspete</li>
+                        <li>Avans online cu cardul <span class="tag">În curând</span></li>
+                        <li>Facturi cu e-Factura</li>
+                        <li>Promoții</li>
+                    </ul>
+                    <a href="https://app.stayora.ro" class="btn"><span>Începe gratuit <stayora-trial></stayora-trial></span></a>
                 </div>
-
-                <div class="form-row">
-                    <textarea class="contact-textarea" name="message" placeholder="Spune-ne despre hotelul tău: câte camere ai și ce folosești acum." aria-label="Mesaj" rows="5" required></textarea>
+                <div class="plan">
+                    <h3 class="plan-name">Asistent AI <span class="tag">În curând</span></h3>
+                    <p class="plan-price">+ <stayora-price of="assistant"></stayora-price> <span>pe lună</span></p>
+                    <p>Se adaugă la Start sau la Standard.</p>
+                    <ul class="ticks">
+                        <li>Răspunde pe Telegram la întrebări despre pensiune</li>
+                        <li>Trimite un rezumat în fiecare dimineață</li>
+                    </ul>
+                    <p class="plan-foot">Nu se poate cumpăra încă și nu face parte din perioada de probă.</p>
                 </div>
+            </div>
+            <div class="pricing-notes"><p>Prețul este pentru o pensiune, oricâte camere are.</p><p>Plata pachetelor nu este pornită încă. Până atunci nu plătești nimic, iar înainte de prima plată te anunțăm pe email cu cel puțin 30 de zile.</p></div>
 
-                <button type="submit" class="contact-btn">Trimite mesajul</button>
-            </form>
-        </div>
-    </section>
+            <div class="compare">
+                <h3>Ce primești în fiecare pachet</h3>
+                <table>
+                    <thead>
+                        <tr><th scope="col">Funcție</th><th scope="col">Start</th><th scope="col">Standard</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Preț pe lună</th><td><stayora-price of="start"></stayora-price></td><td><stayora-price of="standard"></stayora-price></td></tr>
+                        <tr><th scope="row">Calendar și rezervări</th><td><span class="yes">Da</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Camere și tipuri de camere</th><td><span class="yes">Da</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Curățenie</th><td><span class="yes">Da</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Oaspeți</th><td><span class="yes">Da</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Rapoarte de bază</th><td><span class="yes">Da</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Sincronizare cu Booking.com, Airbnb și altele</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Pagină proprie de rezervări</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Link pentru oaspete</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Avans online cu cardul <span class="tag">În curând</span></th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Facturi cu e-Factura, prin Oblio</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Promoții</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Închiderea de zi și lista de așteptare</th><td><span class="no">Nu</span></td><td><span class="yes">Da</span></td></tr>
+                        <tr><th scope="row">Asistent AI pe Telegram <span class="tag">În curând</span></th><td>+ <stayora-price of="assistant"></stayora-price></td><td>+ <stayora-price of="assistant"></stayora-price></td></tr>
+                    </tbody>
+                </table>
+            </div>
 
+            <div class="pricing-faq">
+                <h3>Întrebări despre preț</h3>
+                <div class="faq">
+                    <details>
+                        <summary>Ce se întâmplă după perioada de probă?</summary>
+                        <p>Alegi Start sau Standard. Dacă nu alegi nimic, nu plătești nimic: îți vezi în continuare datele, dar nu mai poți adăuga sau schimba până alegi un pachet. Un cont rămas fără pachet poate fi închis după încă 60 de zile, așa că descarcă-ți din timp o copie a datelor.</p>
+                    </details>
+                    <details>
+                        <summary>Pot schimba pachetul?</summary>
+                        <p>Da, din Setări, când vrei. Dacă treci de la Standard la Start, ce ai creat deja rămâne vizibil, dar funcțiile din Standard se opresc.</p>
+                    </details>
+                    <details>
+                        <summary>Am nevoie de card?</summary>
+                        <p>Nu. Îți faci cont cu adresa de email și începi. Cardul îl pui doar când alegi un pachet plătit.</p>
+                    </details>
+                    <details>
+                        <summary>Datele sunt ale mele?</summary>
+                        <p>Da. Rezervările, oaspeții și facturile îți aparțin și le poți descărca oricând din Setări.</p>
+                    </details>
+                    <details>
+                        <summary>Cum renunț?</summary>
+                        <p>În perioada de probă nu ai ce anula, pentru că nu ai dat un card. Un pachet plătit îl oprești din Setări, la „Plan și facturare”. Separat, îți poți șterge contul din Setări. Ștergerea e imediată și definitivă, așa că descarcă întâi o copie a datelor.</p>
+                    </details>
+                </div>
+                <p class="faq-more"><a class="text-link" href="/faq/">Vezi toate întrebările</a></p>
+            </div>
+            </div>
+        </section>
+
+        <section class="section" id="assistant">
+            <div class="wrap assistant">
+                <div class="assistant-text">
+                    <span class="tag">În curând</span>
+                    <h2>Întrebi pe Telegram, afli pe loc</h2>
+                    <p>Asistentul AI știe ce e în Stayora și îți răspunde în română, ca unui mesaj obișnuit. Util când ești pe drum sau la piață și te sună un client.</p>
+                    <ul class="ticks">
+                        <li>Ce camere sunt libere, azi sau în alte zile</li>
+                        <li>Cine sosește, cine pleacă și cine mai are de plătit</li>
+                        <li>Ce camere sunt de curățat și ce e de reparat</li>
+                        <li>Cât ai încasat și cum merge luna</li>
+                        <li>Un rezumat al zilei, în fiecare dimineață</li>
+                    </ul>
+                    <p class="small">Asistentul doar citește. Nu face, nu mută și nu anulează rezervări: asta rămâne la tine. Întrebările trec prin Telegram și Anthropic (Claude).</p>
+                </div>
+                <figure class="chat">
+                    <figcaption>Stayora <span class="tag">Exemplu de conversație</span></figcaption>
+                    <p class="me">Ce camere am libere mâine?</p>
+                    <p class="bot">Mâine ai 3 camere libere: 103, 105 și 201.</p>
+                    <p class="me">Cine sosește?</p>
+                    <p class="bot">Două sosiri: Maria Ionescu în camera 102 și Andrei Pop în camera 204. Camera 204 nu este curățată încă.</p>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section--grey" id="start">
+            <div class="wrap">
+                <div class="section-head"><h2>Cum începi</h2></div>
+                <ol class="steps">
+                    <li><h3>1. Îți faci cont</h3><p>Cu numele, adresa de email și o parolă. Fără card.</p></li>
+                    <li><h3>2. Îți adaugi camerele</h3><p>Aplicația te ghidează pas cu pas prin camere și prețuri.</p></li>
+                    <li><h3>3. Pui prima rezervare</h3><p>Scrii numele, alegi datele și camera. Restul e opțional.</p></li>
+                </ol>
+                <p class="steps-note">Stayora merge în orice browser, fără instalare. Aplicațiile pentru iPhone și Android vin în curând. Ai nevoie de ajutor la pornire? <a class="text-link" href="#contact">Scrie-ne</a>.</p>
+            </div>
+        </section>
+
+        <section class="closing">
+            <div class="wrap">
+                <h2>Încearcă Stayora la pensiunea ta</h2>
+                <p>Fără card și fără contract. Dacă nu ți se potrivește, nu plătești nimic.</p>
+                <a href="https://app.stayora.ro" class="btn btn--invert"><span>Începe gratuit <stayora-trial></stayora-trial></span></a>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="wrap contact">
+                <div class="section-head">
+                    <h2>Scrie-ne</h2>
+                    <p>Ai o întrebare sau vrei ajutor la pornire? Îți răspundem în cel mult o zi lucrătoare.</p>
+                </div>
+                <form class="contact-form">
+                    <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <label>Numele tău<input type="text" name="name" autocomplete="name" required></label>
+                    <label>Emailul tău<input type="email" name="email" autocomplete="email" required></label>
+                    <label>Mesajul tău<textarea name="message" rows="5" placeholder="De exemplu: câte camere ai și ce folosești acum" required></textarea></label>
+                    <button type="submit" class="btn">Trimite mesajul</button>
+                    <p class="form-status" aria-live="polite"></p>
+                    <p class="muted shot-note">Folosim datele doar ca să îți răspundem. Vezi <a class="text-link" href="https://app.stayora.ro/legal/ro/privacy.html">politica de confidențialitate</a>.</p>
+                </form>
+            </div>
+        </section>
     </main>
 
-    <footer class="footer reveal" id="site-footer">
-        <div class="footer-brand">
-            <a href="#top" class="logo logo-home" aria-label="Stayora – sus">
-                <img src="/public/logo.svg" alt="Stayora" width="120" height="28">
-            </a>
-            <p class="footer-tagline">Program de gestiune pentru hoteluri mici și pensiuni.</p>
-        </div>
-        <div class="footer-links">
-            <div class="footer-col">
-                <span class="footer-col-title">Produs</span>
-                <a href="#features">Funcții</a>
-                <a href="#howItWorks">Cum funcționează</a>
-                <a href="#download">Descarcă</a>
-                <a href="https://app.stayora.ro">Aplicația web</a>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <img src="/public/logo.svg" alt="Stayora" width="104" height="28">
+                    <p>Program de gestiune pentru pensiuni și hoteluri mici.</p>
+                </div>
+                <div>
+                    <h2>Stayora</h2>
+                    <ul>
+                        <li><a href="#features">Funcții</a></li>
+                        <li><a href="#pricing">Prețuri</a></li>
+                        <li><a href="/faq/">Întrebări frecvente</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://app.stayora.ro">Intră în aplicație</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="https://app.stayora.ro/legal/ro/terms.html">Termeni</a></li>
+                        <li><a href="https://app.stayora.ro/legal/ro/privacy.html">Confidențialitate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Urmărește-ne</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/stayora.ro/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/company/stayora" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Ajutor</span>
-                <a href="/faq/">Întrebări frecvente</a>
-                <a href="#contact" data-inquiry="Contact">Contact</a>
-                <a href="/waitlist/">Cere acces</a>
-            </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Legal</span>
-                <a href="https://app.stayora.ro/legal/ro/privacy.html">Confidențialitate</a>
-                <a href="https://app.stayora.ro/legal/ro/terms.html">Termeni</a>
-                <a href="/en/" hreflang="en" lang="en">English</a>
-            </div>
-            <div class="footer-col">
-                <span class="footer-col-title">Urmărește-ne</span>
-                <a href="https://www.instagram.com/stayora.ro/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Stayora pe Instagram">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                    Instagram
-                </a>
-                <a href="https://www.linkedin.com/company/stayora" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Stayora pe LinkedIn">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                    LinkedIn
-                </a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p class="footer-copy">© 2026 Stayora. Toate drepturile rezervate.</p>
+            <p class="copyright">© 2026 Stayora. Toate drepturile rezervate.</p>
         </div>
     </footer>
     <script src="/script.js"></script>
