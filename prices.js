@@ -2,9 +2,9 @@
 // Stayora prices. The ONLY place on the site to change prices and trial days.
 window.STAYORA_PRICES = {
   currency: 'EUR',
-  start: 10,      // pachetul Start, pe lună
-  standard: 30,   // pachetul Standard, pe lună
-  assistant: 10,  // asistentul AI, pe lună, la oricare pachet
+  start: 9,       // pachetul Start, pe lună
+  standard: 29,   // pachetul Standard, pe lună
+  assistant: 9,   // asistentul AI, pe lună, la oricare pachet
   trialDays: 30   // perioada de probă gratuită, în zile
 };
 
