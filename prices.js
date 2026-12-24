@@ -18,7 +18,7 @@ window.STAYORA_PRICES = {
   function trialText(days) {
     if (!ro) return days + (days === 1 ? ' day' : ' days');
     if (days === 1) return '1 zi';
-    // Romanian: 14 zile, but 30 de zile.
+    // Romanian: 19 zile, but 20 de zile.
     return days + (days % 100 === 0 || days % 100 >= 20 ? ' de zile' : ' zile');
   }
 
