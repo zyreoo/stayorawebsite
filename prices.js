@@ -1,6 +1,5 @@
 // Prețurile Stayora. SINGURUL loc din site unde se schimbă prețurile și zilele de probă.
 // Stayora prices. The ONLY place on the site to change prices and trial days.
-// Sumele sunt fără TVA. / Amounts exclude VAT.
 window.STAYORA_PRICES = {
   currency: 'EUR',
   start: 10,      // pachetul Start, pe lună
@@ -44,7 +43,7 @@ window.STAYORA_PRICES = {
           '@type': 'Offer', name: plan[0], price: plan[1], priceCurrency: prices.currency,
           priceSpecification: {
             '@type': 'UnitPriceSpecification', price: plan[1], priceCurrency: prices.currency,
-            valueAddedTaxIncluded: false, billingDuration: 'P1M'
+            billingDuration: 'P1M'
           }
         };
       })
