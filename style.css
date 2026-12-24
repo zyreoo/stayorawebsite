@@ -299,7 +299,7 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; line-height: 1.35; }
 .copyright { margin-top: 36px; color: var(--text-2); font-size: 0.875rem; }
 
 /* Short pages: questions, legal links, redirects */
-.page { padding: 64px 0 88px; }
+.page { padding-block: 64px 88px; }
 .page h1 { font-size: clamp(1.875rem, 4vw, 2.5rem); }
 .page .lead { margin: 12px 0 36px; color: var(--text-2); font-size: 1.0625rem; }
 .page .btn { margin-top: 32px; }
